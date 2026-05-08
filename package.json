@@ -1,0 +1,30 @@
+{
+	"name": "estival-hibernal-themes",
+	"displayName": "Estival & Hibernal Themes",
+	"description": "A pair of VS Code themes: Estival Lumina (light) and Hibernal Noir (dark).",
+	"version": "1.0.0",
+	"publisher": "tcw7468",
+	"engines": {
+		"vscode": "^1.60.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Estival Lumina",
+				"uiTheme": "vs",
+				"path": "./themes/estival-lumina.json"
+			},
+			{
+				"label": "Hibernal Noir",
+				"uiTheme": "vs-dark",
+				"path": "./themes/hibernal-noir.json"
+			}
+		]
+	},
+	"devDependencies": {
+		"jsonc-parser": "^3.3.1"
+	}
+}
