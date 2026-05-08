@@ -733,7 +733,7 @@
 			"name": "Heading 1",
 			"scope": ["heading.1.markdown", "string.quoted.other.heading.1.markdown"],
 			"settings": {
-				"foreground": "#d4d4d4",
+				"foreground": "#eeeeee",
 				"fontStyle": "bold underline"
 			}
 		},
