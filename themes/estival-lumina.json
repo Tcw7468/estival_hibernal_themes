@@ -1438,9 +1438,6 @@
 		"*.readonly": {
 			"underline": true
 		},
-		"*.typeHint": {
-			"italic": true
-		},
 		"builtinConstant": {
 			"underline": true
 		},
@@ -1493,6 +1490,18 @@
 		},
 		"variable.dynamicAttribute": {
 			"foreground": "#9b4600"
+		},
+		"*.typeHint": {
+			"italic": true
+		},
+		"*.typeHintComment": {
+			"italic": true,
+			"bold": false
+		},
+		"class.typeHintComment": {
+			"foreground": "#535ebd",
+			"italic": true,
+			"bold": false
 		}
 	}
 }
