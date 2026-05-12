@@ -395,7 +395,6 @@
 			"name": "Comments: Return",
 			"scope": [
 				"docstring.heading.placeholder.python",
-				"docstring.snippet.placeholder",
 				"docstring.variable.end.sphinx.python",
 				"punctuation.definition.tag.end.docstring",
 				"punctuation.definition.tag.begin.docstring",
@@ -404,6 +403,14 @@
 			"settings": {
 				"fontStyle": "italic",
 				"foreground": "#9d82c0"
+			}
+		},
+		{
+			"name": "Docstring: Snippet Placeholder",
+			"scope": ["docstring.snippet.placeholder"],
+			"settings": {
+				"fontStyle": "italic underline",
+				"foreground": "#7981b3"
 			}
 		},
 		{
