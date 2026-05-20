@@ -959,7 +959,7 @@
 				"meta.function.environment",
 				"meta.function.environment.general",
 				"meta.function.environment.list",
-				"meta.quote.markdown"
+				"markup.quote.markdown"
 			],
 			"settings": {
 				"foreground": "#21007a"
