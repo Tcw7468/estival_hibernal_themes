@@ -135,13 +135,6 @@
 		"extensionButton.prominentHoverBackground": "#0064cc",
 		"focusBorder": "#0069ccb3",
 		"foreground": "#202020",
-		"gauge.background": "#0069cc40",
-		"gauge.border": "#f0f1f2",
-		"gauge.errorBackground": "#ad070740",
-		"gauge.errorForeground": "#ad0707",
-		"gauge.foreground": "#0069cc",
-		"gauge.warningBackground": "#b6950040",
-		"gauge.warningForeground": "#b69500",
 		"gitDecoration.addedResourceForeground": "#587c0c",
 		"gitDecoration.conflictingResourceForeground": "#ad0707",
 		"gitDecoration.deletedResourceForeground": "#ad0707",
@@ -965,7 +958,8 @@
 				"markup.table",
 				"meta.function.environment",
 				"meta.function.environment.general",
-				"meta.function.environment.list"
+				"meta.function.environment.list",
+				"meta.quote.markdown"
 			],
 			"settings": {
 				"foreground": "#21007a"
