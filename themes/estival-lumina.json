@@ -650,6 +650,13 @@
 			}
 		},
 		{
+			"name": "Parameter",
+			"scope": ["variable.parameter", "variable.parameter.function"],
+			"settings": {
+				"foreground": "#311bac"
+			}
+		},
+		{
 			"name": "Variable: function call",
 			"scope": ["variable.parameter.function-call"],
 			"settings": {
