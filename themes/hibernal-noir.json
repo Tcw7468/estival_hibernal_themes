@@ -655,7 +655,7 @@
 				"variable.other.object.property"
 			],
 			"settings": {
-				"foreground": "#FCA06B"
+				"foreground": "#ff9176"
 			}
 		},
 		{
@@ -907,7 +907,7 @@
 			"name": "Namespaces & Modules",
 			"scope": ["entity.name.tag.namespace", "module", "entity.other.attribute-name"],
 			"settings": {
-				"foreground": "#4EC9B0",
+				"foreground": "#b921ff",
 				"fontStyle": ""
 			}
 		},
