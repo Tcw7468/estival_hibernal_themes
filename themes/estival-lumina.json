@@ -536,13 +536,6 @@
 			}
 		},
 		{
-			"name": "Admnonition",
-			"scope": ["entity.name.admonition.qualifier"],
-			"settings": {
-				"foreground": "#F00034"
-			}
-		},
-		{
 			"name": "Enum",
 			"scope": ["entity.name.type.enum"],
 			"settings": {
@@ -1211,6 +1204,13 @@
 			"settings": {
 				"fontStyle": "italic",
 				"foreground": "#5e9793"
+			}
+		},
+		{
+			"name": "Admnonition",
+			"scope": ["entity.name.admonition.qualifier"],
+			"settings": {
+				"foreground": "#F00034"
 			}
 		},
 		{
