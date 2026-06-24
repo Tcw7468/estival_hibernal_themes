@@ -1411,7 +1411,8 @@
 				"support.constant.dom",
 				"support.constant.json",
 				"entity.other.inherited-class",
-				"punctuation.separator.namespace.ruby"
+				"punctuation.separator.namespace.ruby",
+				"keyword.other.important"
 			],
 			"settings": {
 				"foreground": "#C402AA"
