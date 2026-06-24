@@ -112,7 +112,7 @@
 		"editorOverviewRuler.border": "#f0f1f2",
 		"editorOverviewRuler.deletedForeground": "#ad0707",
 		"editorOverviewRuler.errorForeground": "#ad0707",
-		"editorOverviewRuler.findMatchForeground": "#0069cc99",
+		"editorOverviewRuler.findMatchForeground": "#8100cc99",
 		"editorOverviewRuler.modifiedForeground": "#0069cc",
 		"editorOverviewRuler.warningForeground": "#667309",
 		"editorRuler.foreground": "#808080",
