@@ -115,7 +115,7 @@
 		"editorOverviewRuler.findMatchForeground": "#9e3abc99",
 		"editorOverviewRuler.modifiedForeground": "#6aacb8",
 		"editorOverviewRuler.warningForeground": "#e5ba7d",
-		"editorRuler.foreground": "#808080",
+		"editorRuler.foreground": "#404040",
 		"editorStickyScroll.background": "#121314",
 		"editorStickyScroll.border": "#2a2b2c",
 		"editorStickyScroll.shadow": "#00000000",
