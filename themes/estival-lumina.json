@@ -115,7 +115,7 @@
 		"editorOverviewRuler.findMatchForeground": "#8100cc99",
 		"editorOverviewRuler.modifiedForeground": "#0069cc",
 		"editorOverviewRuler.warningForeground": "#667309",
-		"editorRuler.foreground": "#a0a0a0",
+		"editorRuler.foreground": "#a0a0a080",
 		"editorStickyScroll.background": "#edeceb",
 		"editorStickyScroll.border": "#f0f1f2",
 		"editorStickyScroll.shadow": "#00000000",
@@ -1299,7 +1299,7 @@
 			"name": "F-strings: Self",
 			"scope": [
 				"variable.language.special.self.python meta.fstring.python",
-				"meta.fstring.python variable.parameter.function.language.special.self"
+				"meta.fstring.python variable.parameter.function.language.special"
 			],
 			"settings": {
 				"fontStyle": "italic underline"
@@ -1309,7 +1309,9 @@
 			"name": "Self",
 			"scope": [
 				"variable.language.special.self",
-				"variable.parameter.function.language.special.self"
+				"variable.parameter.function.language.special",
+				"variable.parameter.function.language.special.self",
+				"variable.parameter.function.language.special.cls"
 			],
 			"settings": {
 				"fontStyle": "underline"
