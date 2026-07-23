@@ -549,6 +549,7 @@
 				"storage.type.built-in",
 				"support.type.posix-reserved",
 				"storage.type",
+				"storage.type.tag-handle.yaml",
 				"support.type"
 			],
 			"settings": {
@@ -618,7 +619,7 @@
 		},
 		{
 			"name": "Variable: Normal Shell",
-			"scope": ["variable.other.normal.shell"],
+			"scope": ["variable.other.normal.shell", "variable.other.alias.yaml"],
 			"settings": {
 				"foreground": "#6A009B",
 				"fontStyle": "underline italic"
@@ -640,7 +641,8 @@
 			"scope": [
 				"variable.other.assignment.shell",
 				"variable.other.for.shell",
-				"variable.parameter.definition"
+				"variable.parameter.definition",
+				"entity.name.type.anchor.yaml"
 			],
 			"settings": {
 				"foreground": "#A80062",
@@ -905,7 +907,13 @@
 		},
 		{
 			"name": "Namespaces & Modules",
-			"scope": ["entity.name.tag.namespace", "module", "entity.other.attribute-name"],
+			"scope": [
+				"entity.name.tag.namespace",
+				"module",
+				"entity.other.attribute-name",
+				"entity.other.document.begin",
+				"entity.other.document.end"
+			],
 			"settings": {
 				"foreground": "#14747a",
 				"fontStyle": ""
@@ -1233,7 +1241,7 @@
 			"name": "Regex backreference",
 			"scope": "entity.name.tag.backreference.regexp",
 			"settings": {
-				"foreground": "#2B00EB",
+				"foreground": "#7a1cf5",
 				"fontStyle": "italic"
 			}
 		},
@@ -1241,7 +1249,7 @@
 			"name": "Tags",
 			"scope": "entity.name.tag",
 			"settings": {
-				"foreground": "#2B00EB",
+				"foreground": "#7a1cf5",
 				"fontStyle": "bold"
 			}
 		},
