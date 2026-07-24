@@ -1241,7 +1241,7 @@
 			"name": "Regex backreference",
 			"scope": "entity.name.tag.backreference.regexp",
 			"settings": {
-				"foreground": "#7a1cf5",
+				"foreground": "#067faf",
 				"fontStyle": "italic"
 			}
 		},
@@ -1249,7 +1249,7 @@
 			"name": "Tags",
 			"scope": "entity.name.tag",
 			"settings": {
-				"foreground": "#7a1cf5",
+				"foreground": "#067faf",
 				"fontStyle": "bold"
 			}
 		},
