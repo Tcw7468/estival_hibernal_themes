@@ -670,7 +670,12 @@
 		},
 		{
 			"name": "Variable",
-			"scope": ["variable.other.readwrite", "support.variable", "variable.other.local"],
+			"scope": [
+				"variable.other.readwrite",
+				"support.variable",
+				"variable.other.local",
+				"variable.other.unknown"
+			],
 			"settings": {
 				"foreground": "#FFFFFF"
 			}
@@ -918,6 +923,7 @@
 			"scope": [
 				"entity.name.tag.namespace",
 				"module",
+				"entity.name.scope-resolution",
 				"entity.other.attribute-name",
 				"entity.other.document.begin",
 				"entity.other.document.end"
@@ -1387,7 +1393,12 @@
 		},
 		{
 			"name": "Constants",
-			"scope": ["constant.other", "variable.other.enummember", "variable.other.constant"],
+			"scope": [
+				"constant.other",
+				"variable.upper-case",
+				"variable.other.enummember",
+				"variable.other.constant"
+			],
 			"settings": {
 				"foreground": "#FF5959",
 				"fontStyle": "underline"
