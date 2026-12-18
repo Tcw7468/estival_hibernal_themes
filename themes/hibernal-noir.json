@@ -569,7 +569,7 @@
 			"name": "Storage Type Modifiers",
 			"scope": ["storage.modifier"],
 			"settings": {
-				"foreground": "#569CD6",
+				"foreground": "#43f3a1",
 				"fontStyle": ""
 			}
 		},
