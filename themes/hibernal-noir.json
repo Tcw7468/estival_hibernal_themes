@@ -516,7 +516,7 @@
 			"scope": ["keyword.other.unit"],
 			"settings": {
 				"foreground": "#E1F100",
-				"fontStyle": ""
+				"fontStyle": "bold"
 			}
 		},
 		{
