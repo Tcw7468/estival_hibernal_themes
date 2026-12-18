@@ -511,14 +511,14 @@
 				"foreground": "#FCB900"
 			}
 		},
-		{
-			"name": "Keyword: Other Unit",
-			"scope": ["keyword.other.unit"],
-			"settings": {
-				"foreground": "#E1F100",
-				"fontStyle": "bold"
-			}
-		},
+		// {
+		// 	"name": "Keyword: Other Unit",
+		// 	"scope": ["keyword.other.unit"],
+		// 	"settings": {
+		// 		"foreground": "#E1F100",
+		// 		"fontStyle": "bold"
+		// 	}
+		// },
 		{
 			"name": "Constant: Character Math TeX",
 			"scope": ["constant.character.math.tex"],
@@ -559,7 +559,7 @@
 		},
 		{
 			"name": "Storage Type (numbers, strings)",
-			"scope": ["storage.type.number", "storage.type.string"],
+			"scope": ["storage.type.number", "storage.type.string", "keyword.other.unit"],
 			"settings": {
 				"foreground": "#1bf08c",
 				"fontStyle": "bold"
