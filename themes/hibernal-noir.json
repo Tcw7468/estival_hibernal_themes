@@ -685,9 +685,7 @@
 		},
 		{
 			"name": "Variable",
-			"scope": [
-				"variable.other.assignment",
-			],
+			"scope": ["variable.other.assignment"],
 			"settings": {
 				"fontStyle": "bold"
 			}
@@ -934,6 +932,7 @@
 			"name": "Namespaces & Modules",
 			"scope": [
 				"entity.name.tag.namespace",
+				"entity.name.namespace",
 				"module",
 				"entity.name.scope-resolution",
 				"entity.other.attribute-name",
@@ -941,8 +940,14 @@
 				"entity.other.document.end"
 			],
 			"settings": {
-				"foreground": "#b921ff",
-				"fontStyle": ""
+				"foreground": "#b921ff"
+			}
+		},
+		{
+			"name": "Namespace head",
+			"scope": ["meta.head.namespace"],
+			"settings": {
+				"fontStyle": "bold"
 			}
 		},
 		{

@@ -932,6 +932,7 @@
 			"name": "Namespaces & Modules",
 			"scope": [
 				"entity.name.tag.namespace",
+				"entity.name.namespace",
 				"module",
 				"entity.name.scope-resolution",
 				"entity.other.attribute-name",
@@ -940,7 +941,13 @@
 			],
 			"settings": {
 				"foreground": "#14747a",
-				"fontStyle": ""
+			}
+		},
+		{
+			"name": "Namespace head",
+			"scope": ["meta.head.namespace"],
+			"settings": {
+				"fontStyle": "bold"
 			}
 		},
 		{
