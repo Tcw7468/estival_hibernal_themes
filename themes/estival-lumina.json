@@ -671,13 +671,23 @@
 		{
 			"name": "Variable",
 			"scope": [
+				"variable.other",
 				"variable.other.readwrite",
+				"variable.other.object",
+				"variable.other.assignment",
 				"support.variable",
 				"variable.other.local",
 				"variable.other.unknown"
 			],
 			"settings": {
 				"foreground": "#000000"
+			}
+		},
+		{
+			"name": "Variable",
+			"scope": ["variable.other.assignment"],
+			"settings": {
+				"fontStyle": "bold"
 			}
 		},
 		{
